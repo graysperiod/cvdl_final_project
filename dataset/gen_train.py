@@ -3,9 +3,9 @@ import random
 import os
 from PIL import Image
 
-input_path = "./data/PMC-VQA/train.csv"
-output_path = "./data/PMC-VQA/train_5k.csv"
-image_root = "./data/PMC-VQA/images"
+input_path = "/home/aaron/local-data/aaron/prompt4trust/train.csv"
+output_path = "/home/aaron/local-data/aaron/prompt4trust/train_5k.csv"
+image_root = "/home/aaron/local-data/aaron/prompt4trust/images"
 
 SEED = 42
 random.seed(SEED)

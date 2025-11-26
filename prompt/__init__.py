@@ -1,4 +1,5 @@
-from prompt import medmcqa, pmcvqa
+from . import pmcvqa
+from dataset import medmcqa
 
 
 def build_policy_prompt(dataset_name, question_text, option_list, image = None):
